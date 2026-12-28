@@ -4,6 +4,10 @@
 
 This is a GitHub copy of [hmajid2301’s Markdown converter](https://gitlab.com/hmajid2301/markdown-mermaid-to-images). The original tool renders each fenced `mermaid` block as a PNG. I [adapted the output for the mark converter](https://github.com/gulldan/markdown-mermaid-to-images/commit/c82887d76f35b146316f0adfe8abda6db10e405a) so it can pick up each image as an attachment.
 
+This is the PNG the converter produced from the request and response in the [sample file](tests/data/example.md). A reader can see the exchange even if their Markdown viewer cannot render Mermaid.
+
+<img src="docs/preview/request.png" width="380" alt="The client sends a POST request. Flask responds with HTTP 400 Validation Error.">
+
 ## What changes in the file
 
 The [sample Markdown](tests/data/example.md) contains two graphs, a sequence diagram and a JSON block. The converter renders the three diagrams and leaves the JSON as code.

@@ -4,6 +4,10 @@
 
 Это копия [конвертера Markdown от hmajid2301](https://gitlab.com/hmajid2301/markdown-mermaid-to-images) на GitHub. Исходная утилита превращает каждый блок кода с пометкой `mermaid` в PNG. Я [доработал формат вывода для конвертера mark](https://github.com/gulldan/markdown-mermaid-to-images/commit/c82887d76f35b146316f0adfe8abda6db10e405a), чтобы он мог подхватить изображения как вложения.
 
+Вот PNG, который конвертер создал из [примера в репозитории](tests/data/example.md). Обмен сообщениями можно увидеть и в редакторе без поддержки Mermaid.
+
+<img src="docs/preview/request.png" width="380" alt="Клиент отправляет POST-запрос. Flask отвечает кодом 400 с ошибкой проверки данных.">
+
 ## Что меняется в файле
 
 В [примере Markdown](tests/data/example.md) есть два графа, диаграмма последовательности и блок JSON. Конвертер создаёт три изображения, а JSON оставляет в виде кода.
